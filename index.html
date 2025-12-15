@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nando • Portfólio</title>
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    
+    <header class="header">
+      <h1 class="logo">Fernando Benevides</h1>
+
+      <nav class="nav">
+        <a href="#about" class="nav-link" data-i18n="navAbout">Sobre </a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">Projetos</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contato </a>
+
+        
+
+        <button id="langBtn" class="nav-link">EN / PT</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <h2 data-i18n="aboutTitle">Sobre mim</h2>
+
+        <p data-i18n="aboutText">
+          Sou desenvolvedor de software com foco em .NET, C#, JavaScript e TypeScript, trabalhando com APIs modernas, 
+          aplicações web e interfaces bem estruturadas. Tenho interesse especial em escrever código limpo, 
+          compreensível e sustentável, buscando sempre boas práticas, arquitetura sólida e soluções simples para problemas complexos.
+           
+          Antes de migrar para a tecnologia, construí minha carreira no ambiente da gastronomia profissional, 
+          onde aprendi disciplina, atenção aos detalhes, trabalho sob pressão e responsabilidade com resultados. 
+          Essa experiência moldou minha forma de pensar e hoje se reflete diretamente na maneira como abordo o desenvolvimento de software.
+
+          A transição para a programação foi um desafio consciente e gradual, movido pela curiosidade, 
+          pela vontade de aprender continuamente e pelo desejo de construir soluções que tenham impacto real. Atualmente, 
+          sigo aprofundando meus estudos e projetos, unindo consistência técnica, aprendizado constante e compromisso com qualidade.
+        </p>
+        <a
+             id="cv-download"
+             class="cv-button"
+             download
+            data-i18n="downloadCv"
+                                 >
+                   Baixe meu currículo
+        </a>
+      </section>
+
+      <section id="projects" class="section">
+        <h2 data-i18n="projectsTitle">Projetos</h2>
+
+        <div class="grid">
+
+          <div class="card project-card">
+            <div class="card-image">
+              <img src="assets/net.png" alt="Imagem do projeto API .NET" />
+            </div>
+            <h3 data-i18n="card1Title">API REST Completa</h3>
+            <p data-i18n="card1Text">
+              API RESTful completa com autenticação, validação, persistência de dados e boas práticas de arquitetura.
+            </p>
+            <a href="https://github.com/Nando2503/APICatalogue"target="_blank"class="card-link">
+              <svg viewBox="0 0 24 24"width="20"height="20"fill="currentColor">
+                <path d="M12 .5A12 12 0 0 0 0 12.6a12.1 12.1 0 0 0 8.2 11.5c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.2 1v-.9c-2.6-.3-5.4-1.4-5.4-6.2 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1a5 5 0 0 1 1.1 3.2c0 4.8-2.8 5.9-5.4 6.2v1.1c0 .3.2.7.8.6A12.1 12.1 0 0 0 24 12.6 12 12 0 0 0 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="card project-card">
+            <div class="card-image">
+              <img src="assets/react de novo.jpg"alt="Imagem do painel React"/>
+            </div>
+            <h3 data-i18n="card2Title">Consumo de API com React</h3>
+            <p data-i18n="card2Text">
+              Aplicação React para consumo de API REST, com foco em integração frontend-backend, organização de estado e componentização.
+            </p>
+            <a href="https://github.com/Nando2503/API-REACT-STUDENTS"target="_blank"class="card-link">
+              <svg viewBox="0 0 24 24"width="20"height="20"fill="currentColor">
+                <path d="M12 .5A12 12 0 0 0 0 12.6a12.1 12.1 0 0 0 8.2 11.5c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.2 1v-.9c-2.6-.3-5.4-1.4-5.4-6.2 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1a5 5 0 0 1 1.1 3.2c0 4.8-2.8 5.9-5.4 6.2v1.1c0 .3.2.7.8.6A12.1 12.1 0 0 0 24 12.6 12 12 0 0 0 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="card project-card">
+            <div class="card-image">
+              <img src="assets/MVC.jpg"alt="Imagem do projeto API .NET"/>
+            </div>
+            <h3 data-i18n="card3Title">Sistema MVC Completo</h3>
+            <p data-i18n="card3Text">
+              Sistema web completo utilizando arquitetura MVC, com camadas bem definidas, regras de negócio, autenticação e persistência de dados.
+            </p>
+
+            <a href="https://github.com/Nando2503/RestaurantMVC-.NET6.0-Legacy-"target="_blank"class="card-link">
+              <svg viewBox="0 0 24 24"width="20"height="20"fill="currentColor">
+                <path d="M12 .5A12 12 0 0 0 0 12.6a12.1 12.1 0 0 0 8.2 11.5c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.2 1v-.9c-2.6-.3-5.4-1.4-5.4-6.2 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1a5 5 0 0 1 1.1 3.2c0 4.8-2.8 5.9-5.4 6.2v1.1c0 .3.2.7.8.6A12.1 12.1 0 0 0 24 12.6 12 12 0 0 0 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="card project-card">
+            <div class="card-image">
+              <img src="assets/micro.png" alt="Imagem microsservices" />
+            </div>
+            <h3 data-i18n="card4Title">E-commerce com Microsserviços</h3>
+            <p data-i18n="card4Text">
+              E-commerce com microsserviços, utilizando serviços independentes para catálogo, pedidos e autenticação, com foco em escalabilidade e arquitetura distribuída.
+            </p>
+            <a href="https://github.com/Nando2503/VSHOP-Microsservice_ECommerce-.NET6-"target="_blank"class="card-link">
+              <svg viewBox="0 0 24 24"width="20"height="20"fill="currentColor">
+                <path d="M12 .5A12 12 0 0 0 0 12.6a12.1 12.1 0 0 0 8.2 11.5c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.2 1v-.9c-2.6-.3-5.4-1.4-5.4-6.2 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1a5 5 0 0 1 1.1 3.2c0 4.8-2.8 5.9-5.4 6.2v1.1c0 .3.2.7.8.6A12.1 12.1 0 0 0 24 12.6 12 12 0 0 0 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2 data-i18n="contactTitle">Contato</h2>
+        <p data-i18n="contactText">
+          Sinta-se à vontade para entrar em contato comigo pelas redes sociais, e-mail ou telefone (disponível no currículo) para trabalhos independentes, projetos, parcerias de longo prazo ou consultorias.
+        </p>
+
+        <div class="contact-icons">
+
+
+          <a href="https://github.com/Nando2503" target="_blank" class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M12 .5A12 12 0 0 0 0 12.6a12.1 12.1 0 0 0 8.2 11.5c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.2 1v-.9c-2.6-.3-5.4-1.4-5.4-6.2 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1a5 5 0 0 1 1.1 3.2c0 4.8-2.8 5.9-5.4 6.2v1.1c0 .3.2.7.8.6A12.1 12.1 0 0 0 24 12.6 12 12 0 0 0 12 .5z"/>
+            </svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/fernando-benevides-8804b222b/?trk=opento_sprofile_details"target="_blank"class="icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6C1.13 6 0 4.88 0 3.5C0 2.12 1.13 1 2.5 1C3.87 1 4.98 2.12 4.98 3.5ZM0.22 8H4.78V24H0.22V8ZM8.32 8H12.7V10.02H12.76C13.36 8.92 14.78 7.76 17.02 7.76C22.06 7.76 23 10.88 23 15.02V24H18.44V15.88C18.44 13.74 18.4 11.02 15.56 11.02C12.68 11.02 12.28 13.34 12.28 15.74V24H7.72V8H8.32Z"/>
+            </svg>
+          </a>
+
+          <button id="copy-email" class="icon" aria-label="Copiar e-mail">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path
+                d="M20.5 4H3.5C2.67 4 2 4.67 2 5.5v13c0 .83.67 1.5 1.5 1.5h17c.83 0 1.5-.67 1.5-1.5v-13c0-.83-.67-1.5-1.5-1.5ZM19.5 7.25l-7.5 5-7.5-5V6l7.5 5 7.5-5v1.25Z"
+              />
+            </svg>
+          </button>
+
+          <div id="copy-popup" class="copy-popup" data-i18n="copiedPopUp">Copiado!</div>
+          
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p data-i18n="footer">© 2025 Nandosss</p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
